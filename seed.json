@@ -1,0 +1,23 @@
+{
+  "household": {
+    "id": "house-demo-001",
+    "name": "青禾公寓・3 號房",
+    "inviteCode": "HEYA3"
+  },
+  "members": [
+    { "id": "m1", "name": "小果", "points": 50 },
+    { "id": "m2", "name": "小娜", "points": 40 },
+    { "id": "m3", "name": "小紫", "points": 35 },
+    { "id": "m4", "name": "小陳", "points": 25 }
+  ],
+  "tasks": [
+    { "id": "t1", "title": "倒垃圾", "icon": "🗑️", "assignee": "小娜", "points": 10, "status": "pending" },
+    { "id": "t2", "title": "整理客廳", "icon": "🧹", "assignee": "小果", "points": 10, "status": "pending" },
+    { "id": "t3", "title": "清洗洗手台", "icon": "🫧", "assignee": "小紫", "points": 15, "status": "completed" }
+  ],
+  "inventory": [
+    { "id": "i1", "name": "衛生紙", "icon": "🧻", "quantity": 2, "threshold": 3, "unit": "包" },
+    { "id": "i2", "name": "垃圾袋", "icon": "🛍️", "quantity": 8, "threshold": 3, "unit": "個" },
+    { "id": "i3", "name": "洗碗精", "icon": "🧴", "quantity": 1, "threshold": 2, "unit": "瓶" }
+  ]
+}
